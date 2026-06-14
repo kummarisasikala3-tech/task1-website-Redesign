@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Local Service Business</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', sans-serif; 
+      margin:0; 
+      padding:0; 
+      line-height:1.6; 
+      color:#333;
+    }
+    header { 
+      background:#ffffff; 
+      padding:20px 40px; 
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a { 
+      margin:0 15px; 
+      text-decoration:none; 
+      color:#333; 
+      font-weight:500; 
+    }
+    nav a:hover { color:#0077cc; }
+    header button { 
+      background:#0077cc; 
+      color:#fff; 
+      border:none; 
+      padding:10px 20px; 
+      border-radius:5px; 
+      cursor:pointer; 
+    }
+    .hero { 
+      background:linear-gradient(to right, #0077cc, #00aaff); 
+      color:#fff; 
+      text-align:center; 
+      padding:100px 20px; 
+    }
+    .hero h1 { font-size:2.5em; margin-bottom:20px; }
+    .hero button { 
+      background:#fff; 
+      color:#0077cc; 
+      border:none; 
+      padding:12px 25px; 
+      border-radius:5px; 
+      cursor:pointer; 
+      font-weight:bold; 
+    }
+    .section { padding:60px 20px; text-align:center; }
+    .section h2 { margin-bottom:30px; font-size:1.8em; }
+    .cards { 
+      display:flex; 
+      justify-content:center; 
+      gap:30px; 
+      flex-wrap:wrap; 
+    }
+    .card { 
+      background:#f9f9f9; 
+      padding:30px; 
+      width:250px; 
+      border-radius:10px; 
+      box-shadow:0 2px 8px rgba(0,0,0,0.1); 
+      transition:transform 0.2s; 
+    }
+    .card:hover { transform:translateY(-5px); }
+    form { 
+      display:flex; 
+      flex-direction:column; 
+      width:350px; 
+      margin:0 auto; 
+    }
+    form input, form button { 
+      margin:10px 0; 
+      padding:12px; 
+      border:1px solid #ccc; 
+      border-radius:5px; 
+    }
+    form button { 
+      background:#0077cc; 
+      color:#fff; 
+      border:none; 
+      cursor:pointer; 
+      font-weight:bold; 
+    }
+    footer { 
+      background:#333; 
+      color:#fff; 
+      text-align:center; 
+      padding:20px; 
+      margin-top:40px; 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div><strong>LOGO</strong></div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <button>Book Now</button>
+</header>
+
+<section class="hero">
+  <h1>Reliable Salon Services Near You</h1>
+  <p>Affordable, fast, and trusted by 500+ customers</p>
+  <button>Schedule Appointment</button>
+</section>
+
+<section class="section">
+  <h2>Why Choose Us</h2>
+  <div class="cards">
+    <div class="card">💡 Certified Experts</div>
+    <div class="card">💰 Affordable Pricing</div>
+    <div class="card">⚡ Quick Service</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">✂ Hair Styling</div>
+    <div class="card">💅 Nail Care</div>
+    <div class="card">💆 Spa Treatments</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Testimonials</h2>
+  <p>"Great service!" - Customer A</p>
+  <p>"Loved the experience!" - Customer B</p>
+</section>
+
+<section class="section">
+  <h2>Get a Free Quote</h2>
+  <form>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <input type="tel" placeholder="Phone">
+    <button>Submit</button>
+  </form>
+</section>
+
+<footer>
+  <p>📍 Address | 📞 Phone | ✉ Email | 🔗 Social Links</p>
+</footer>
+
+</body>
+</html>
